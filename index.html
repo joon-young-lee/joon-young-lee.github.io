@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Joon Young Lee studies the Milky Way through the chemical abundances of its stars.">
+  <meta name="theme-color" content="#111c2c">
+  <title>Joon Young Lee | Galactic Astronomy</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #172539;
+      --muted: #425671;
+      --paper: #f5f7fa;
+      --navy: #111c2c;
+      --light: #dce7f4;
+      --accent: #91e0d6;
+      --rule: #cbd5e0;
+      font-family: system-ui, sans-serif;
+      line-height: 1.65;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); }
+    a { color: inherit; text-underline-offset: .25em; }
+    a:hover { text-decoration-thickness: .15em; }
+    a:focus-visible { outline: .15rem solid currentColor; outline-offset: .3rem; }
+    .wrap { width: min(68rem, calc(100% - 3rem)); margin-inline: auto; }
+    .skip { position: absolute; top: .5rem; left: .5rem; padding: .5rem 1rem; background: white; color: var(--ink); z-index: 1; }
+    .skip:not(:focus) { clip-path: inset(50%); }
+    .masthead { background: var(--navy); color: white; }
+    .masthead .wrap { display: flex; justify-content: space-between; align-items: center; gap: .5rem 1.5rem; flex-wrap: wrap; padding-block: 1.15rem; border-bottom: 1px solid #3c4b61; }
+    .home { font-weight: 650; text-decoration: none; }
+    .hero {
+      color: white;
+      background: radial-gradient(ellipse at 85% 92%, #184b57 0%, transparent 58%), var(--navy);
+      padding-block: clamp(4rem, 10vw, 8rem);
+    }
+    .eyebrow { color: var(--accent); font-weight: 650; font-size: .9rem; letter-spacing: .13em; text-transform: uppercase; }
+    h1, h2, h3, p { margin: 0; }
+    h1, h2 { font-family: Georgia, serif; font-weight: 400; line-height: 1.04; }
+    h1 { margin-block: .75rem 1.4rem; font-size: clamp(3.2rem, 9vw, 7.2rem); letter-spacing: -.055em; }
+    h2 { font-size: clamp(2.5rem, 5vw, 4rem); letter-spacing: -.04em; }
+    h3 { font-size: 1.18rem; line-height: 1.35; }
+    .hero p:last-child { max-width: 34rem; color: var(--light); font-size: clamp(1.15rem, 2.3vw, 1.45rem); }
+    .research { padding-block: clamp(3.5rem, 8vw, 6rem); }
+    .research > p { max-width: 42rem; margin-top: 1.15rem; color: var(--muted); font-size: 1.12rem; }
+    .topics { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; list-style: none; margin: 2.5rem 0 0; padding: 0; }
+    .topics li { border-top: 1px solid var(--rule); padding-top: 1.15rem; }
+    .topics p { margin-top: .55rem; color: var(--muted); }
+    footer .wrap { border-top: 1px solid var(--rule); padding-block: 1.35rem; color: var(--muted); }
+    @media (max-width: 42rem) {
+      .wrap { width: calc(100% - 2rem); }
+      .topics { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap">
+      <a class="home" href="#top">Joon Young Lee</a>
+      <nav aria-label="Main navigation"><a href="#research">Research</a></nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="name">
+      <div class="wrap">
+        <p class="eyebrow">Galactic astronomy</p>
+        <h1 id="name">Joon Young Lee</h1>
+        <p>I use stellar abundances to study how the Milky Way’s disk formed and evolved.</p>
+      </div>
+    </section>
+    <section class="research wrap" id="research" aria-labelledby="research-title">
+      <h2 id="research-title">Research</h2>
+      <p>The elements found in stars carry clues about the gas those stars formed from. I compare the chemical abundances of Milky Way disk stars with model predictions to investigate the disk’s history.</p>
+      <ul class="topics">
+        <li>
+          <h3>Stellar abundances</h3>
+          <p>Using measurements of elements in disk stars to trace the Galaxy’s chemical evolution.</p>
+        </li>
+        <li>
+          <h3>The Milky Way disk</h3>
+          <p>Studying how the disk’s stellar populations formed and evolved over time.</p>
+        </li>
+        <li>
+          <h3>Model comparison</h3>
+          <p>Evaluating how well different models reproduce observed stellar abundances.</p>
+        </li>
+      </ul>
+    </section>
+  </main>
+  <footer><div class="wrap">Joon Young Lee</div></footer>
+</body>
+</html>
